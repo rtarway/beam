@@ -147,7 +147,7 @@ typing_extensions==4.9.0
 tzdata==2024.1
 tzlocal==5.2
 uritemplate==4.1.1
-urllib3==2.2.0
+urllib3==2.7.0
 wrapt==1.16.0
 zipp==3.17.0
 zstandard==0.22.0
